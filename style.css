@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: rgba(236, 242, 248, 1);
+  font-family: "Barlow Semi Condensed", sans-serif;
+}
+.container {
+  width: 75%;
+  height: 80vh;
+  gap: 24px;
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "daniel daniel jonathan kira"
+    "jeanette patrick patrick kira";
+}
+.box1 {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(115, 63, 200, 1);
+  grid-area: daniel;
+  border-radius: 8px;
+  padding: 30px;
+  gap: 20px;
+  background-image: url(./images/“.svg);
+  background-repeat: no-repeat;
+  background-position: 85% 2%;
+}
+.profile {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+.heading {
+  font-weight: 500;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 1);
+}
+.heading2 {
+  font-weight: 500;
+  font-size: 13px;
+  color: rgba(72, 85, 106, 1);
+}
+.subheading {
+  font-weight: 500;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.5);
+}
+.subheading2 {
+  color: rgba(72, 85, 106, 0.5);
+  font-weight: 500;
+  font-size: 11px;
+}
+.maintext {
+  font-size: 20px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 1);
+}
+.text {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(207, 207, 207, 0.7);
+}
+.box2 {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(72, 85, 106, 1);
+  grid-area: jonathan;
+  border-radius: 8px;
+  padding: 30px;
+  gap: 20px;
+}
+.box3 {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 1);
+  grid-area: kira;
+  border-radius: 8px;
+  padding: 35px;
+  gap: 20px;
+}
+.maintext2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: rgba(72, 85, 106, 1);
+}
+.text2 {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(72, 85, 106, 0.7);
+}
+.box4 {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 1);
+  grid-area: jeanette;
+  border-radius: 8px;
+  padding: 35px;
+  gap: 20px;
+}
+.box5 {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(25, 32, 45, 1);
+  grid-area: patrick;
+  border-radius: 8px;
+  padding: 35px;
+  gap: 20px;
+}
